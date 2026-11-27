@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Editors / OS
+.vscode/
+.DS_Store
+
+# Local logs & captures (may contain device serials)
+*.log
+captures/
